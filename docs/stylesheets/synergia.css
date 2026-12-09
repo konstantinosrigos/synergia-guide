@@ -1,0 +1,79 @@
+/* Synergia look: colours from synergia-web design/tokens.json, Figtree font served from this site. */
+@font-face {
+  font-family: "Figtree";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/figtree-400.woff") format("woff");
+}
+@font-face {
+  font-family: "Figtree";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/figtree-700.woff") format("woff");
+}
+
+:root {
+  --md-text-font: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --md-code-font: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #B14D38;
+  --md-primary-fg-color--light: #c8664f;
+  --md-primary-fg-color--dark: #8f3c2a;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #1F7A8C;
+  --md-default-bg-color: #F8F7F4;
+  --md-default-fg-color: #1E2430;
+  --md-typeset-a-color: #B14D38;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #172131;
+  --md-primary-bg-color: #EEF2F7;
+  --md-accent-fg-color: #5EC2D3;
+  --md-default-bg-color: #0F1724;
+  --md-typeset-a-color: #F59A80;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+/* Screenshots: soft frame, like a card in the app */
+.md-typeset img.shot,
+.md-typeset p > img {
+  border: 1px solid #E3E1DB;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(30, 36, 48, 0.08);
+}
+.md-typeset img.small {
+  max-width: 480px;
+  width: 100%;
+}
+
+/* The five steps on the home page */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.6rem;
+  margin: 1.2rem 0;
+}
+.steps a {
+  display: block;
+  padding: 0.8rem 0.9rem;
+  border-radius: 10px;
+  color: #083141 !important;
+  text-decoration: none;
+}
+.steps a strong { display: block; font-size: 0.85rem; }
+.steps a span { font-size: 0.7rem; }
+.steps a:hover { filter: brightness(0.97); }
+.step-ideas { background: #FBE3EF; }
+.step-discussion { background: #DFF0FA; }
+.step-vote { background: #ECE7FD; }
+.step-results { background: #FDF4D3; }
+.step-plan { background: #DFF6E7; }
