@@ -6,7 +6,6 @@ copyright: Synergia by The Synergy Network · Delft
 
 theme:
   name: material
-  custom_dir: overrides
   language: en
   logo: assets/images/synergia-mark.png
   favicon: assets/images/synergia-mark.png
