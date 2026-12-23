@@ -21,6 +21,12 @@
 ??? question "Can I change the steps of a challenge?"
     Organisers can add a step on **Edit challenge**, under **Steps**. A step that has started can't be removed.
 
+??? question "What's the difference between a comment and building on an idea?"
+    A comment is a reaction to an idea. When you [build on an idea](build-on-an-idea.md), you add a new idea of your own that people can like and vote on.
+
+??? question "Why can't I write in a document?"
+    You need the role **Edit** or **Organise**. With **Take part** you can read and comment. Documents are also locked from the moment a vote opens until the challenge moves on to the Plan step.
+
 ??? question "How do I switch to Dutch?"
     Press **NL** at the top right of any page.
 

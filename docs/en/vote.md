@@ -1,29 +1,76 @@
-# Vote
+# Step 3: Vote
 
-In the **Vote** step, members choose their favourites. Votes are secret: nobody sees who you voted for, and results only appear when voting closes.
+In this step, members choose their favourites. Votes are secret: nobody sees who you voted for, and the results only appear when voting closes.
+
+## Set up the vote
+
+<span class="who who-organiser">Organisers</span>
+
+### Pick the options
+
+![Picking the ideas to vote on](../assets/screenshots/en/vote-pick.png){ .shot width="786" }
+
+<div class="marks" markdown>
+1. Tick the ideas people will vote on. The most liked ideas come first.
+2. Need an option that nobody suggested? Press **Write your own option**.
+</div>
+
+Under **Vote options** you can shorten the wording. You need at least 2 options.
+
+### Set the rules
+
+![The rules of the vote](../assets/screenshots/en/vote-rules.png){ .shot width="790" }
+
+<div class="marks" markdown>
+1. Write the question.
+2. Choose how many options each person may pick.
+3. Choose when voting closes.
+4. Press **Preview the ballot** to see what members will see.
+5. Press **Open voting**.
+</div>
+
+You can also send a reminder email to members who haven't voted, 1 or 2 days before the vote closes.
+
+### Open it
+
+![Confirming that voting opens](../assets/screenshots/en/vote-confirm.png){ .shot width="498" }
+
+<div class="marks" markdown>
+1. Check the summary, then press **Open voting**.
+</div>
+
+!!! warning
+    You can't change the options once voting starts.
 
 ## Cast your vote
 
-1. Open the challenge and choose the **Vote** tab (or **Vote now** on your dashboard).
-2. Tick the options you want. The text at the top says how many you may choose.
-3. Press **Send my vote**.
+<span class="who">Everyone</span>
 
-![Voting](../assets/screenshots/en/vote.png)
+Open the **Vote** tab, or press **Vote now** on your dashboard.
 
-Changed your mind? Press **Change my vote**. You can change it until voting closes. **How this vote works** on the right shows the closing time.
+![Choosing three ideas](../assets/screenshots/en/vote-cast.png){ .shot width="1180" }
 
-## Set up the vote (organisers)
+<div class="marks" markdown>
+1. Press the options you want. The text at the top says how many you may choose.
+2. Press **Send my vote**.
+</div>
 
-On the challenge page or the **Vote** tab, press **Set up the vote**.
+Changed your mind? You can change your vote until voting closes.
 
-![Setting up the vote](../assets/screenshots/en/vote-setup.png)
+![Your vote is in](../assets/screenshots/en/vote-done.png){ .shot width="1180" }
 
-1. **Pick from the ideas**: tick the ideas people will vote on. The most liked come first. Each one is copied in as a vote option, linked to the idea. You can shorten the wording, or write your own options. You need at least 2.
-2. **Rules**: write the question, choose the fewest and most choices per person, and when voting closes.
-3. Choose a **reminder email** for members who haven't voted yet: 1 or 2 days before closing, or none.
-4. Press **Preview the ballot** to see what members will see, then **Open voting**.
+<div class="marks" markdown>
+1. Press **Change my vote**, pick again and save.
+</div>
 
-!!! warning
-    Options can't be changed once voting starts. Opening the vote also ends idea collection and the discussion.
+## Close the vote
 
-While the vote is open, organisers can **Change closing date** or **Close voting now**. Turnout so far is shown on the right.
+<span class="who who-organiser">Organisers</span>
+
+Voting closes by itself on the closing date. Under **For organisers** you can move that date, or close the vote earlier.
+
+![The Close voting now button](../assets/screenshots/en/vote-close.png){ .shot width="1180" }
+
+<div class="marks" markdown>
+1. Press **Close voting now**, then confirm. The results appear straight away.
+</div>

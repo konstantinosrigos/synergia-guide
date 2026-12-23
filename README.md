@@ -25,7 +25,10 @@ Then open http://127.0.0.1:8000 (Dutch: http://127.0.0.1:8000/nl/).
 
 ## Screenshots
 
-The screenshots come from a local copy of Synergia filled with the demo data (synergia-backend `bin/scripts/seed-demo.js`), logged in as the demo organiser Anna. All names and texts in them are invented.
+The screenshots come from a local copy of Synergia filled with the demo data (synergia-backend `bin/scripts/seed-demo.js`), logged in as the demo people Sanne (organiser) and Noor (member). All names and texts in them are invented.
+
+In the English pictures, the blue numbers match the numbered steps under each picture (`<div class="marks" markdown>` in the page).
+The English pages were rewritten first; the Dutch pages still have the older text and pictures.
 
 ## Settings
 
