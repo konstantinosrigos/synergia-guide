@@ -1,38 +1,55 @@
-# Collect ideas
+# Step 1: Ideas
 
-While a challenge is in the **Ideas** step, members share ideas and like the ones they agree with. Open the challenge and choose the **Ideas** tab.
+<span class="who">Everyone</span>
 
-![The ideas board](../assets/screenshots/en/ideas-board.png)
+In this step, members share ideas and like the ones they agree with.
 
-At the top you see the question and until when ideas are open. On the right are the most liked ideas so far.
+## Find your way on the ideas board
+
+Open the challenge and choose the **Ideas** tab. At the top you see the question and until when ideas are open.
+
+![The ideas board](../assets/screenshots/en/ideas-board.png){ .shot width="1180" }
+
+<div class="marks" markdown>
+1. Press **Add your idea** to share an idea of your own.
+2. Press **Like** on ideas you agree with. The most liked ideas rise to the top.
+</div>
+
+With **Search ideas** you find ideas by words in them. With **Sort by** you see the most liked, the newest or the most discussed ideas first.
 
 ## Add your idea
 
-1. Press **Add your idea**.
-2. Write your idea in one line, for example *"Brighter street lights on Stationsweg"*.
-3. Under **Tell us more**, explain the problem and what would make it better.
-4. Press **Share idea**.
+![Adding an idea](../assets/screenshots/en/idea-add.png){ .shot width="600" }
 
-![Adding an idea](../assets/screenshots/en/add-idea.png){ .small }
+<div class="marks" markdown>
+1. Write your idea in one line.
+2. Tell us more: what is the problem, and what would make it better?
+3. Press **Share idea**. Your name is shown next to it.
+</div>
 
-Your name is shown next to your idea.
+## Comment on an idea
 
-## Like, comment and build on ideas
+Press the title of an idea to open it.
 
-- Press **Like** on ideas you agree with. The most liked ideas rise to the top.
-- Open an idea to read it in full and add a **comment** or a reply.
-- Press **Build on this** to add your own idea that takes another one further. Both stay linked.
+![An idea with the comment box](../assets/screenshots/en/idea-page.png){ .shot width="1180" }
 
-![An idea with its comments](../assets/screenshots/en/idea-page.png)
+<div class="marks" markdown>
+1. Press **Like** if you agree.
+2. Press **Build on this idea** if you want to take it further. See [Build on an idea](build-on-an-idea.md).
+3. Write what you think of the idea.
+4. Press **Post comment**.
+</div>
 
-## Find ideas
+## Move on to the next step
 
-- **Search ideas** finds ideas by words in them.
-- **Sort by** shows the most liked, the newest or the most discussed ideas first.
-- Organisers can sort ideas into **folders**.
+<span class="who who-organiser">Organisers</span>
 
-## For organisers
+When you have enough ideas, open the **Challenge page** tab.
 
-- The ideas step ends on the date you set. To change it, use **Edit challenge**.
-- When you have enough ideas, move on: **Start the discussion** or **Set up the vote** (see the next pages). That closes idea collection.
-- For an idea collection without a vote, use **Show the results** when you're done. Everyone then sees which ideas were liked most.
+![The Start the discussion button](../assets/screenshots/en/discussion-next.png){ .shot width="1180" }
+
+<div class="marks" markdown>
+1. Press **Start the discussion**. See [Step 2: Discussion](discuss.md).
+</div>
+
+If your challenge has no discussion or vote, press **Show the results** when you're done. Everyone then sees which ideas were liked most.

@@ -30,6 +30,7 @@ theme:
     - navigation.footer
     - navigation.top
     - navigation.indexes
+    - navigation.sections
     - search.highlight
     - content.tooltips
 
@@ -56,21 +57,35 @@ plugins:
             Getting started: Aan de slag
             Create a challenge: Een uitdaging maken
             Invite people: Mensen uitnodigen
-            Collect ideas: Ideeën verzamelen
-            Discuss the ideas: De ideeën bespreken
-            Vote: Stemmen
-            Results and the plan: Uitslag en plan
+            Organise a challenge: Een uitdaging organiseren
+            The five steps: De vijf stappen
+            "1. Ideas": "1. Ideeën"
+            Build on an idea: Voortbouwen op een idee
+            "2. Discussion": "2. Discussie"
+            "3. Vote": "3. Stemmen"
+            "4 and 5. Results and plan": "4 en 5. Uitslag en plan"
+            Write documents together: Samen documenten schrijven
+            Groups and organisations: Groepen en organisaties
+            Events: Evenementen
+            Settings and profile: Instellingen en profiel
             Questions: Vragen
 
 nav:
   - Home: index.md
   - Getting started: getting-started.md
-  - Create a challenge: create-a-challenge.md
-  - Invite people: invite-people.md
-  - Collect ideas: collect-ideas.md
-  - Discuss the ideas: discuss.md
-  - Vote: vote.md
-  - Results and the plan: results-and-plan.md
+  - Organise a challenge:
+      - Create a challenge: create-a-challenge.md
+      - Invite people: invite-people.md
+  - The five steps:
+      - "1. Ideas": collect-ideas.md
+      - Build on an idea: build-on-an-idea.md
+      - "2. Discussion": discuss.md
+      - "3. Vote": vote.md
+      - "4 and 5. Results and plan": results-and-plan.md
+  - Write documents together: documents.md
+  - Groups and organisations: groups-and-organisations.md
+  - Events: events.md
+  - Settings and profile: settings.md
   - Questions: questions.md
 
 extra:
@@ -88,6 +103,7 @@ markdown_extensions:
       permalink: true
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.keys
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
